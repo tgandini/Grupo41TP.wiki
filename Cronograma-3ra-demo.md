@@ -11,3 +11,8 @@
 **Lunes 8 Julio**
 * Codeo de HU nuevas
 
+**Miercoles 10 Julio**
+* Testeo de HU nuevas y codeo de HU restantes
+
+**Viernes 12 Julio**
+* Codeo de HU restantes
